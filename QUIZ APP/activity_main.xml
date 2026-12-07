@@ -1,0 +1,46 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/white">
+    <TextView android:layout_width="match_parent" android:layout_height="58dp"
+        android:gravity="center_vertical" android:paddingStart="20dp"
+        android:text="Quiz App" android:textColor="@color/white" android:textSize="20sp"
+        android:textStyle="bold" android:background="@color/purple"/>
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="18dp" android:gravity="center_horizontal">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="❔" android:textSize="100sp" android:layout_marginTop="14dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Test Your Knowledge" android:textSize="23sp" android:textStyle="bold"
+                android:textColor="@color/text_dark" android:layout_marginTop="4dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Choose a category and start the quiz" android:textSize="14sp"
+                android:textColor="@color/text_dark" android:layout_marginTop="8dp" android:layout_marginBottom="24dp"/>
+            <LinearLayout android:id="@+id/categoryGeneral" style="@style/CategoryCard" android:background="@drawable/category_purple">
+                <TextView style="@style/CategoryIcon" android:text="🎓"/>
+                <LinearLayout style="@style/CategoryTextColumn">
+                    <TextView style="@style/CategoryTitle" android:text="General Knowledge"/>
+                    <TextView style="@style/CategorySub" android:text="10 Questions"/>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/categoryScience" style="@style/CategoryCard" android:background="@drawable/category_blue">
+                <TextView style="@style/CategoryIcon" android:text="⚗"/>
+                <LinearLayout style="@style/CategoryTextColumn">
+                    <TextView style="@style/CategoryTitle" android:text="Science"/>
+                    <TextView style="@style/CategorySub" android:text="10 Questions"/>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/categoryTechnology" style="@style/CategoryCard" android:background="@drawable/category_green">
+                <TextView style="@style/CategoryIcon" android:text="💻"/>
+                <LinearLayout style="@style/CategoryTextColumn">
+                    <TextView style="@style/CategoryTitle" android:text="Technology"/>
+                    <TextView style="@style/CategorySub" android:text="10 Questions"/>
+                </LinearLayout>
+            </LinearLayout>
+            <Button android:id="@+id/startQuiz" android:layout_width="match_parent"
+                android:layout_height="54dp" android:layout_marginTop="12dp"
+                android:text="START QUIZ" android:textColor="@color/white"
+                android:backgroundTint="@color/deep_purple"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

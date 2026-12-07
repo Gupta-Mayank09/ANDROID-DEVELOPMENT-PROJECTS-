@@ -1,0 +1,11 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp" android:background="@color/white">
+    <TextView android:id="@+id/answersTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Answers" android:textSize="22sp" android:textStyle="bold" android:textColor="@color/purple"
+        android:padding="8dp"/>
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:id="@+id/answersContainer" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical"/>
+    </ScrollView>
+</LinearLayout>
