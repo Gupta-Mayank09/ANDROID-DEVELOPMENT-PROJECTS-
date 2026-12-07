@@ -1,0 +1,8 @@
+<resources>
+    <color name="purple">#5200D8</color>
+    <color name="light_purple">#EEE5F6</color>
+    <color name="magenta">#941477</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="dark_gray">#444444</color>
+</resources>
